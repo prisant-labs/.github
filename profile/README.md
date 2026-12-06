@@ -57,7 +57,7 @@ Version badges on this page update themselves. Everything else is written by han
 
 - 🔄 **[repo-sync-tool](#-repo-sync-tool)** · 🟡 Beta<br>A tray app that keeps cloned repos fresh without touching your work
 
-- 📌 **[windows-explorer-powerpane](#-windows-explorer-powerpane)** · 🟢 Stable · 🚀 Start here · 🆕 New<br>A fork of QuickPane, renamed Explorer PowerPane, that puts pinned folders inside every File Explorer window
+- 📌 **[windows-explorer-powerpane](#-windows-explorer-powerpane)** · 🟢 Stable · 🚀 Start here<br>A fork of QuickPane, renamed Explorer PowerPane, that puts pinned folders inside every File Explorer window
 
 - 🎧 **[audiobook-organizer](#-audiobook-organizer)** · 🟠 Pre-release<br>Scan an audiobook library and rehearse a tidy-up before anything moves
 
@@ -66,14 +66,12 @@ Version badges on this page update themselves. Everything else is written by han
 
 - 🎨 **[starlight-visual-customizer](#-starlight-visual-customizer)** · 🟡 Beta · 🚀 Start here<br>Design a Starlight docs theme visually, then export one CSS file
 
-- 📖 **[repo-pages](#-repo-pages)** · 🟢 Stable · 🆕 New<br>Publish any git repository as a static website where every file is readable
+- 📖 **[repo-pages](#-repo-pages)** · 🟢 Stable<br>Publish any git repository as a static website where every file is readable
 
 
 ### 3D print models
 
 - 🔌 **[3d-cable-box-parametric-openscad](#-3d-cable-box-parametric-openscad)** · 🟢 Stable · 🚀 Start here<br>A parametric cable box with bed slicing and snap-fit seams
-
-- 🌱 **[3d-yard-spike-parametric-openscad](#-3d-yard-spike-parametric-openscad)** · 🟠 Pre-release<br>A parametric ground spike for posts and tubing that prints without supports
 
 
 ---
@@ -106,9 +104,9 @@ Pick up tomorrow exactly where today's agent session stopped. These skills cover
 
 **Recent releases:**
 
-- [v0.14.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.14.0) (Nov 2026): Adds `plab-org-profile-readme`, a skill that keeps a GitHub organization's profile README true to its public repositories and opens a pull request with the changes. Session wrap-ups now close with a summary of what was done and what is next.
-- [v0.13.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.13.0) (Nov 2026): Adds `plab-ship`, a manual skill that documents, verifies, screens, and merges finished branches in one pass. No existing skill changed.
-- [v0.12.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.12.0) (Nov 2026): `plab-wrap-session` now writes its log before it asks any question, so closing a terminal mid-question still leaves a complete log. `plab-project-pulse` also ranks work by readiness for a long autonomous run.
+- [v0.16.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.16.0) (Dec 2026): In the Claude desktop app, a session resumed with `plab-continue-session` now titles itself from the work it takes up. A session log written after a resume also records whether the plan it resumed was followed.
+- [v0.15.1](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.15.1) (Nov 2026): The plugin listings in Claude Code and Codex now end their description with the release date. No skill changed.
+- [v0.15.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.15.0) (Nov 2026): The Codex plugin page now shows a website, a developer, descriptions, and suggested prompts. No skill changed.
 
 **Status:** actively released, with frequent point releases. The marketplace sometimes pins one release behind the latest.
 
@@ -138,9 +136,9 @@ Write a non-fiction book with Claude without losing track of what is true. Speci
 
 **Recent releases:**
 
-- [v0.2.1](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.1) (Oct 2026): Removes a Stop hook that sent Claude back to work at the end of every turn in every earlier release.
-- [v0.2.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.0) (Oct 2026): Adds `nfs-adopt`, which brings in a manuscript you already started. A book created by 0.1.x needs one command after updating: `/nonfiction-studio:nfs-doctor migrate`.
-- [v0.1.1](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.1.1) (Sep 2026): Skills that run a command-line tool, such as `nfs-quick-scan` and `nfs-tour`, now work after a marketplace install. The update does not touch your book's files.
+- [v0.3.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.3.0) (Dec 2026): Two new guides take a new or an existing book from install to a first checked chapter. The status board shows each chapter's gate history, and the chapter check can now find a name capitalized two ways across chapters.
+- [v0.2.4](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.4) (Nov 2026): The quality gate now warns when a claim cites a source record that was deleted. A corrected source reopens its claims once, instead of at every session.
+- [v0.2.3](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.3) (Nov 2026): A gate check on a chapter name that matches no chapter now stops with an error. Before, it reported a pass.
 
 **Status:** the core authoring workflow is complete and is tested end to end in the Claude Code CLI on Ubuntu and Windows. Cowork and claude.ai chat cannot install the plugin as shipped, because it keeps its command-line tools in a top-level `bin/` folder; moving them is an open decision. Needs Node 22.12 or later.
 
@@ -187,9 +185,9 @@ Add one marketplace, and every Prisant Labs plugin becomes a one-line install, i
 
 **Recent catalog changes:**
 
-- [Nov 12, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-12): `prisant-powertools` is repinned to v0.14.0, adding `plab-org-profile-readme`, a manual-only skill that keeps an organization's profile README current.
-- [Nov 6, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-06): `prisant-powertools` is repinned to v0.13.0, adding `plab-ship`, a manual skill that documents, verifies, screens, and merges finished branches.
-- [Nov 3, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-03): `prisant-powertools` is repinned to v0.12.0. `plab-wrap-session` now writes its log first, and `plab-continue-session` no longer reports a pull request merged during a wrap as new work.
+- [Dec 4, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-04): `nonfiction-studio` is repinned to v0.3.0, and `prisant-powertools` to v0.16.0, which titles a resumed session in the Claude desktop app from the work it takes up.
+- [Nov 30, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-30): `nonfiction-studio` is repinned to v0.2.4. The quality gate warns when a claim's source record is missing, and a corrected source reopens its claims once.
+- [Nov 25, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-25): `prisant-powertools` is repinned to v0.15.1 and v0.15.0, so its listings end with the release date and the Codex plugin page shows a website and suggested prompts.
 
 **Status:** live. Both listed plugins, prisant-powertools and nonfiction-studio, install now.
 
@@ -271,9 +269,9 @@ Keep the Files panel open and still navigate by heading. Outline View puts a syn
 
 **Recent releases:**
 
+- [0.4.2](https://github.com/prisant-labs/typora-plugin-outline-view/releases/tag/0.4.2) (Dec 2026): Settings now save without the "Allow Typora to run this shell command?" dialog on macOS. Settings are stored on your computer only, so they no longer travel with a synced `.typora` folder.
 - [0.4.1](https://github.com/prisant-labs/typora-plugin-outline-view/releases/tag/0.4.1) (Oct 2026): Fixes a thick line on the left edge of the outline dock, most visible with Windows in dark mode and a light Typora theme.
 - [0.4.0](https://github.com/prisant-labs/typora-plugin-outline-view/releases/tag/0.4.0) (Oct 2026): Outline View can now tell you when a newer version is available and update itself without leaving the outline, through a small update pill.
-- [0.3.2](https://github.com/prisant-labs/typora-plugin-outline-view/releases/tag/0.3.2) (Sep 2026): Fixes two macOS problems: a heading's row no longer disappears while Typora shows its source, and outline navigation reliably scrolls the editor again.
 
 **Status:** listed in Typora's Community Plugin marketplace. Supports Windows and macOS, and needs Community Plugin 2.10.21 or later.
 
@@ -299,9 +297,9 @@ Reach your favorite folders and Markdown files in one click. Favorites adds a Ty
 
 **Recent releases:**
 
+- [0.5.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.5.0) (Nov 2026): You can create a new group while you add a Favorite, and move a Favorite to another group by dragging it.
 - [0.4.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.4.0) (Nov 2026): Add Favorite can now save any Markdown file or folder, through Typora's own dialogs or a typed path. These additions have automated tests, but nobody has tried them in Typora yet.
 - [0.3.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.3.0) (Oct 2026): Add a Browse root with Typora's own folder picker, and move Home and Drives anywhere in your root list. Favorites, Recent, and Browse each get their own icon.
-- [0.2.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.2.0) (Oct 2026): Adds a Browse tab: a folder tree that starts at roots you choose and stays put while Typora's own file tree follows whatever you open elsewhere.
 
 **Status:** an early release. Windows is the development platform, where it has been installed and used, though its full native test checklist is still in progress. macOS is supported but less tested natively: Recent now works on both platforms, but Browse's macOS behavior is unconfirmed in Typora. Needs Community Plugin 2.10.21 or later.
 
@@ -340,7 +338,7 @@ Keep a whole library of cloned repos fresh without risking your work. RepoSync i
 
 ### 📌 [windows-explorer-powerpane](https://github.com/prisant-labs/windows-explorer-powerpane)
 
-*🟢 Stable · 🚀 Start here · 🆕 New · Windows 10 and 11*
+*🟢 Stable · 🚀 Start here · Windows 10 and 11*
 
 ![release](https://img.shields.io/github/v/release/prisant-labs/windows-explorer-powerpane?display_name=tag&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/windows-explorer-powerpane?style=flat-square)
 
@@ -353,17 +351,17 @@ Keep your folders one click away inside File Explorer itself. This project began
 - A pane of pinned folder groups and tabs, embedded in each Explorer window, floating beside it, or docked to a screen edge
 - Recent folders, drives, network shares, and WSL distros in the same pane
 - Support for Open and Save dialogs, including a starting folder for each app
-- Quick actions and custom commands, such as copying a path or opening a terminal
+- Quick actions and custom commands, such as copying a path or opening a terminal, plus optional keyboard shortcuts for up to nine pinned folders
 - From this fork: Windows 11 tab support, a redesigned Settings window, and an update notice
 - Local storage only: groups are folders of shortcuts, settings are a JSON file, and no code is injected into Explorer
 
 **Recent releases:**
 
-- [v4.0.0.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.0.0.1) (Nov 2026): Fixes a file dialog's search box being cut off when the pane sits inside it, and makes the width grip resize that dialog's own pane instead of every Explorer window's.
-- [v4.0.0.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.0.0.0) (Nov 2026): QuickPane is renamed Explorer PowerPane, with a new icon and its own data folder. The old repository address now redirects here.
-- [v3.13.0.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v3.13.0.1) (Nov 2026): PowerPane's own file and folder pickers now list your pins in their navigation pane, instead of getting a pane attached that did not follow a move or resize.
+- [v4.6.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.1) (Dec 2026): A drive dragged into a tab keeps its name. Reordering tabs by drag keeps the selected tab and lands where the drop marker shows.
+- [v4.6.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.0) (Dec 2026): Dropping files from Explorer onto a folder in the pane no longer moves or copies them unless you turn on **Drop onto folders**. Every drag from Explorer now says what the drop will do.
+- [v4.5.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.5.1) (Dec 2026): Escape closes a pane menu inside Explorer and inside a file dialog. Two Settings search results now leave keyboard focus where it is useful.
 
-**Status:** actively released. Recent changes were checked in Windows Sandbox and by unit tests, and a few issues stay open, such as PowerPane exiting after an Explorer restart. Each release carries checksums and a build provenance attestation.
+**Status:** actively released. Recent changes were checked in Windows Sandbox and by unit tests, and a few issues stay open, such as importing Quick Access pins and an occasional busy cursor in Explorer. Each release carries checksums and a build provenance attestation.
 
 ---
 
@@ -432,7 +430,7 @@ Give a [Starlight](https://starlight.astro.build/) documentation site its own lo
 
 ### 📖 [repo-pages](https://github.com/prisant-labs/repo-pages)
 
-*🟢 Stable · 🆕 New · GitHub Actions and GitHub Pages*
+*🟢 Stable · GitHub Actions and GitHub Pages*
 
 ![release](https://img.shields.io/github/v/release/prisant-labs/repo-pages?display_name=tag&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/repo-pages?style=flat-square)
 
@@ -443,16 +441,18 @@ Give any git repository a website without running a server or a frontend build. 
 **What's inside:**
 
 - A GitHub Action that builds a repository with its full history and deploys it to GitHub Pages
-- A single-file viewer for Markdown, HTML, CSV, JSON, YAML, code, images, and PDF
-- A folder tree and New, Updated, Authors, and History tabs built from your commits
+- A single-file viewer for Markdown, HTML, CSV, JSON, YAML, code, images, and PDF, with keyboard and screen-reader support
+- A folder tree, a repository map, and New, Updated, Authors, and History tabs built from your commits
+- Search across file names, headings, and Markdown text, charts for CSV files, and Mermaid diagrams
 - A generator that is one Python script, using only the standard library
 - Checks that refuse a private repository unless you allow it, plus a list of what each run published
 - Reader settings for theme, text size, row density, and tree sorting
 
 **Recent releases:**
 
-- [v1.0.1](https://github.com/prisant-labs/repo-pages/releases/tag/v1.0.1) (Nov 2026): Updates the bundled Markdown library, so hostile Markdown is less able to slow a reader's tab. A file that relies on certain parsing edge cases can render differently.
-- [v1.0.0](https://github.com/prisant-labs/repo-pages/releases/tag/v1.0.0) (Nov 2026): The first versioned release publishes a repository through one workflow file and a GitHub Action. A workflow on the action's major version picks up later releases on its next rebuild.
+- [v1.5.2](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.2) (Dec 2026): Updates the bundled Markdown and Mermaid libraries, and stops a false broken-link report for indented code inside a block quote. No workflow change is needed.
+- [v1.5.1](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.1) (Dec 2026): A link to a hand-written anchor in a Markdown file now lands on that anchor instead of staying at the top of the file.
+- [v1.5.0](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.0) (Dec 2026): Search now matches the text of Markdown files, and CSV charts gain more aggregations and sorting. The repository map can color files by their last change.
 
 **Status:** active, and the action, viewer, and generator all run the live demo. repo-pages publishes nearly every tracked file. A GitHub Pages site can be public even when its repository is private, so read the [FAQ](https://github.com/prisant-labs/repo-pages#-faq) before you deploy.
 
@@ -466,7 +466,7 @@ Parametric models you can print as they are or reshape in OpenSCAD. New here? St
 
 *🟢 Stable · 🚀 Start here · OpenSCAD with BOSL2*
 
-![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&label=stable&style=flat-square) ![next](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&include_prereleases&label=next&color=orange&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/3d-cable-box-parametric-openscad?style=flat-square)
+![release](https://img.shields.io/github/v/release/prisant-labs/3d-cable-box-parametric-openscad?display_name=tag&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/3d-cable-box-parametric-openscad?style=flat-square)
 
 **Get it:** download a preset STL from the [`library/` folder](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/tree/main/library) or the [Releases page](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/releases). You need nothing beyond your slicer.
 
@@ -476,52 +476,21 @@ Hide a desk's cable clutter in a box sized to your own setup. Print a preset as 
 
 - Configurable openings on each wall, an optional wrap post, interior stabilizer fins, and floor cutouts
 - Optional Gridfinity interfaces
+- Rounded bottom edges, chamfered top edges, lid removal relief, and optional magnetic lid retention
 - A slicing mode that splits the box to fit your print bed, then joins the pieces with tab or snap-fit seams
-- Nine ready-made presets with STLs, and a validation suite covering 118 scenarios
+- Nine ready-made presets with STLs, and a validation suite covering 132 scenarios
 
 **Recent releases:**
 
+- [v2.0.0](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/releases/tag/v2.0.0) (Nov 2026): The first stable v2 adds edge treatment, lid removal relief, magnetic lid retention, and a choice of plug or skirt lids. Several defaults changed, so the same settings can render different geometry than in v1.
 - [v2.0.0-rc.6](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/releases/tag/v2.0.0-rc.6) (Oct 2026, release candidate): The Gridfinity base now fits a standard baseplate with solid, support-free feet, and sliced seams interlock with a sawtooth joint so the halves stay level.
 - [v2.0.0-rc.5](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/releases/tag/v2.0.0-rc.5) (Oct 2026, release candidate): The lid now actually fits the box, fixing a fault present in every version back to v1.0.0, and sliced pieces sit flat on the bed instead of hanging on their floor clips.
-- [v2.0.0-rc.4](https://github.com/prisant-labs/3d-cable-box-parametric-openscad/releases/tag/v2.0.0-rc.4) (Oct 2026, release candidate): Eight small calibration coupons let you test-print individual fits, such as the lid and the Gridfinity base, before committing to a full box.
 
-**Status:** v1 is the stable release, and v2 is at the release-candidate stage. To customize a box, you need OpenSCAD 2021.01 or later with the BOSL2 library, or the standalone bundle attached to each release.
-
----
-
-### 🌱 [3d-yard-spike-parametric-openscad](https://github.com/prisant-labs/3d-yard-spike-parametric-openscad)
-
-*🟠 Pre-release · OpenSCAD with BOSL2*
-
-![last commit](https://img.shields.io/github/last-commit/prisant-labs/3d-yard-spike-parametric-openscad?style=flat-square) ![license](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)
-
-```bash
-git clone https://github.com/prisant-labs/3d-yard-spike-parametric-openscad.git
-cd 3d-yard-spike-parametric-openscad
-openscad yard-spike-parametric.scad
-```
-
-Stake down signs, solar lights, and garden markers with a spike that fits your post or tubing. With one setting on, it prints standing up with no supports and no bridges.
-
-**What's inside:**
-
-- A square or round connector, a solid spike or 2 to 16 spines, and cone, ogive, or chisel tips
-- Retention options: a tie band, grip rings, and a cross hole for a screw
-- A support-free mode that leaves no face overhanging past 45 degrees
-- Five saved presets, from a slip-fit square post to a heavy-duty spike for rocky ground
-- A verification script that renders 29 configurations and measures each mesh
-
-**Recent changes (unreleased):**
-
-- [v5, untagged](https://github.com/prisant-labs/3d-yard-spike-parametric-openscad/blob/main/README.md#v5): Support-free mode leaves no face steeper than 45 degrees, so the spike prints standing up without supports. Five saved presets load automatically in OpenSCAD.
-- [v4, untagged](https://github.com/prisant-labs/3d-yard-spike-parametric-openscad/blob/main/README.md#v4): Spine count, thickness, and angle became adjustable, and cone, ogive, and chisel tips arrived. The model now scales with its connector size.
-- [v3, untagged](https://github.com/prisant-labs/3d-yard-spike-parametric-openscad/blob/main/README.md#v3): A tie band, grip rings, and a screw hole hold the spike in its post. Bad settings now fail with a readable message.
-
-**Status:** no releases yet. You need OpenSCAD 2021.01 or later with the BOSL2 library, or you can upload the `.scad` to MakerWorld's Parametric Model Maker. All 29 test configurations pass on both of OpenSCAD's geometry engines.
+**Status:** v2 is the stable release. Some of it has not been printed yet, including a Gridfinity base seated in a standard baseplate, the reworked lid top, and the sawtooth seams. To customize a box, you need OpenSCAD 2021.01 or later with the BOSL2 library, or the standalone bundle attached to each release.
 
 ---
 
-Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC BY-NC 4.0 for 3d-yard-spike-parametric-openscad, which remixes a non-commercial design. Issues and pull requests are welcome in each project's own repository.
+Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. Issues and pull requests are welcome in each project's own repository.
 
 <div align="center">
 
