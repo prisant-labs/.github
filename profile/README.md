@@ -74,6 +74,11 @@ Version badges on this page update themselves. Everything else is written by han
 - 🔌 **[3d-cable-box-parametric-openscad](#-3d-cable-box-parametric-openscad)** · 🟢 Stable · 🚀 Start here<br>A parametric cable box with bed slicing and snap-fit seams
 
 
+### Tabletop games
+
+- 🧭 **[ttrpg-five-foot-step](#-ttrpg-five-foot-step)** · 🟠 Pre-release · 🚀 Start here · 🆕 New<br>A battle map editor for game masters that lets you walk the map at eye level
+
+
 ---
 
 ## 🤖 Agent tooling
@@ -490,7 +495,36 @@ Hide a desk's cable clutter in a box sized to your own setup. Print a preset as 
 
 ---
 
-Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. Issues and pull requests are welcome in each project's own repository.
+## 🎲 Tabletop games
+
+Tools for game masters who run tabletop roleplaying games. New here? Start with [Five Foot Step](#-ttrpg-five-foot-step).
+
+### 🧭 [ttrpg-five-foot-step](https://projects.prisantlabs.com/ttrpg-five-foot-step/)
+
+*🟠 Pre-release · 🚀 Start here · 🆕 New · Desktop browser, no install*
+
+![website](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Fttrpg-five-foot-step%2F&label=site&style=flat-square)
+
+**Get it:** open [the editor](https://projects.prisantlabs.com/ttrpg-five-foot-step/) in a desktop browser. Nothing to install.
+
+Draw a battle map for your table, then walk through it at eye level to see what your players will see. The editor is one HTML file, makes no network requests, and generates all of its art in code.
+
+**What's inside:**
+
+- A 2D grid editor with tools for rooms, walls, doors, objects, and prebuilt rooms
+- A first-person walkthrough, where doors and stairs work as you move
+- 33 settings, 25 floors, and 148 object types
+- 48 prebuilt rooms and scenes, a seeded layout generator, and 15 sample maps
+- A 3D view of the current map that you can orbit, cut away, or walk through
+- A preview of the rebuilt app, kept beside the current editor
+
+**Recent changes:** the site was first published in December 2026. The source repository is private, so there is no public changelog yet.
+
+**Status:** an early pre-release that has not been play-tested at a real table. The site is public, but the source is private and has no license yet.
+
+---
+
+Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. Five Foot Step has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
 
 <div align="center">
 
