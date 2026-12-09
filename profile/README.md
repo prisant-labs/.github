@@ -73,6 +73,8 @@ Version badges on this page update themselves. Everything else is written by han
 
 - 🔌 **[3d-cable-box-parametric-openscad](#-3d-cable-box-parametric-openscad)** · 🟢 Stable · 🚀 Start here<br>A parametric cable box with bed slicing and snap-fit seams
 
+- 📐 **[3d-printable-models](#-3d-printable-models)** · 🟠 Pre-release<br>Parametric ground stakes and a pool skimmer basket that you size in OpenSCAD's Customizer
+
 
 ### Tabletop games
 
@@ -495,6 +497,34 @@ Hide a desk's cable clutter in a box sized to your own setup. Print a preset as 
 
 ---
 
+### 📐 [3d-printable-models](https://github.com/prisant-labs/3d-printable-models)
+
+*🟠 Pre-release · OpenSCAD 2021.01 or later*
+
+![last commit](https://img.shields.io/github/last-commit/prisant-labs/3d-printable-models?style=flat-square) ![license](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey?style=flat-square)
+
+**Get it:** open a model's `.scad` file from its folder in [`models/`](https://github.com/prisant-labs/3d-printable-models/tree/main/models) in OpenSCAD, set it up in the Customizer, and export your own STL.
+
+Print a part sized to the thing it has to fit, instead of hunting for one that almost fits. Each model in this collection opens in OpenSCAD's Customizer, where every size and option is a setting.
+
+**What's inside:**
+
+- A ground stake that prints standing up and plugs into a square post or a round tube, such as the stem of a solar path light, with five presets
+- A ground stake that prints lying on its side, so the spike's length runs along the layers, with three presets
+- A replacement basket for an in-ground pool skimmer, with a detachable end so every part prints flat
+- Three short fit tests for the skimmer basket, to check its fits before a whole basket prints
+- A script for each model that renders it and measures the result
+
+**Recent changes (unreleased):**
+
+- [Horizontal ground stake v1, unreleased](https://github.com/prisant-labs/3d-printable-models/blob/main/models/ground-stake-print-horizontal/README.md#v1-unreleased): The first version prints lying on its side with no face past 40 degrees. Its solar path light preset has fitted a real pole.
+- [Vertical ground stake v5, unreleased](https://github.com/prisant-labs/3d-printable-models/blob/main/models/ground-stake-print-vertical/README.md#v5-unreleased): A support-free mode leaves no face steeper than 45 degrees, so the stake prints standing up without supports. Five saved presets load automatically in OpenSCAD.
+- [Pool skimmer basket v1.5, unreleased](https://github.com/prisant-labs/3d-printable-models/blob/main/models/pool-skimmer-basket/README.md#v15-unreleased): One dropdown picks the part to print, and three fit tests check the fits first. Renders run about twice as fast.
+
+**Status:** no model has a tagged release yet, so you export your own STL from its `.scad` file. Both ground stakes have fitted a real part in a test print, and the skimmer basket's current version has not been printed. The vertical stake also needs the BOSL2 library; the other two need no libraries.
+
+---
+
 ## 🎲 Tabletop games
 
 Tools for game masters who run tabletop roleplaying games. New here? Start with [Five Foot Step](#-ttrpg-five-foot-step).
@@ -524,7 +554,7 @@ Draw a battle map for your table, then walk through it at eye level to see what 
 
 ---
 
-Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. Five Foot Step has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
+Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. The models in 3d-printable-models are CC BY-NC 4.0, and its shared scripts are MIT. Five Foot Step has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
 
 <div align="center">
 
