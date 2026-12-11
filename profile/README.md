@@ -132,7 +132,7 @@ Pick up tomorrow exactly where today's agent session stopped. These skills cover
 
 Write a non-fiction book with Claude without losing track of what is true. Specialist subagents draft, every factual claim is tied to a source or marked unverified, and a quality gate decides when a chapter is done.
 
-**What's inside:** a Claude Code plugin with 15 skills, 8 subagents, and 9 command-line engines.
+**What's inside:** a Claude Code plugin with 17 skills, 11 subagents, and 9 command-line engines.
 
 - An intake interview that captures your book's thesis, audience, and voice, with the voice measured from your own writing
 - Research that builds an evidence ledger, and drafting that anchors every factual claim to it or tags it `[UNVERIFIED]`
@@ -143,9 +143,9 @@ Write a non-fiction book with Claude without losing track of what is true. Speci
 
 **Recent releases:**
 
-- [v0.3.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.3.0) (Dec 2026): Two new guides take a new or an existing book from install to a first checked chapter. The status board shows each chapter's gate history, and the chapter check can now find a name capitalized two ways across chapters.
-- [v0.2.4](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.4) (Nov 2026): The quality gate now warns when a claim cites a source record that was deleted. A corrected source reopens its claims once, instead of at every session.
-- [v0.2.3](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.3) (Nov 2026): A gate check on a chapter name that matches no chapter now stops with an error. Before, it reported a pass.
+- [v0.5.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.5.0) (Dec 2026): A chapter check can now go deeper, adding a reviewer that explains your voice markers and a reviewer that checks the chapter against the rest of the book.
+- [v0.4.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.4.0) (Dec 2026): You can now ask for a developmental read of the whole book. A new editor agent reports how the book reads from start to finish, without editing anything.
+- [v0.3.1](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.3.1) (Dec 2026): The drafting partner now points you to the skill that builds endnotes and a bibliography, instead of to a citation agent that was never shipped.
 
 **Status:** the core authoring workflow is complete and is tested end to end in the Claude Code CLI on Ubuntu and Windows. Cowork and claude.ai chat cannot install the plugin as shipped, because it keeps its command-line tools in a top-level `bin/` folder; moving them is an open decision. Needs Node 22.12 or later.
 
@@ -192,9 +192,9 @@ Add one marketplace, and every Prisant Labs plugin becomes a one-line install, i
 
 **Recent catalog changes:**
 
+- [Dec 9, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-09): `nonfiction-studio` is repinned to v0.5.0. Authors can now run a deeper chapter check that adds a voice review and a continuity review.
+- [Dec 7, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-07): `nonfiction-studio` is repinned to v0.4.0 and then to v0.3.1. Authors can now request a developmental read of the whole book, and the drafting partner points to the correct citation-building skill.
 - [Dec 4, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-04): `nonfiction-studio` is repinned to v0.3.0, and `prisant-powertools` to v0.16.0, which titles a resumed session in the Claude desktop app from the work it takes up.
-- [Nov 30, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-30): `nonfiction-studio` is repinned to v0.2.4. The quality gate warns when a claim's source record is missing, and a corrected source reopens its claims once.
-- [Nov 25, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-25): `prisant-powertools` is repinned to v0.15.1 and v0.15.0, so its listings end with the release date and the Codex plugin page shows a website and suggested prompts.
 
 **Status:** live. Both listed plugins, prisant-powertools and nonfiction-studio, install now.
 
@@ -364,9 +364,9 @@ Keep your folders one click away inside File Explorer itself. This project began
 
 **Recent releases:**
 
+- [v4.7.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.7.0) (Dec 2026): A tab can now move or copy to another profile on its own. Settings names each group by its tabs and says when Windows refuses a shortcut.
 - [v4.6.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.1) (Dec 2026): A drive dragged into a tab keeps its name. Reordering tabs by drag keeps the selected tab and lands where the drop marker shows.
 - [v4.6.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.0) (Dec 2026): Dropping files from Explorer onto a folder in the pane no longer moves or copies them unless you turn on **Drop onto folders**. Every drag from Explorer now says what the drop will do.
-- [v4.5.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.5.1) (Dec 2026): Escape closes a pane menu inside Explorer and inside a file dialog. Two Settings search results now leave keyboard focus where it is useful.
 
 **Status:** actively released. Recent changes were checked in Windows Sandbox and by unit tests, and a few issues stay open, such as importing Quick Access pins and an occasional busy cursor in Explorer. Each release carries checksums and a build provenance attestation.
 
