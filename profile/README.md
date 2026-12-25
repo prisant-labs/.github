@@ -33,13 +33,15 @@ Version badges on this page update themselves. Everything else is written by han
 
 ### Agent tooling
 
-- 🔧 **[prisant-powertools](#-prisant-powertools)** · 🟡 Beta · 🚀 Start here<br>Fifteen agent skills for session continuity, decision briefs, peer review, specs, usage audits, shipping, and profile READMEs
+- 🔧 **[prisant-powertools](#-prisant-powertools)** · 🟡 Beta · 🚀 Start here<br>Eighteen agent skills for session continuity, decision briefs, peer review, specs, usage audits, shipping, documentation, and profile READMEs
 
 - 📚 **[nonfiction-studio](#-nonfiction-studio)** · 🟡 Beta<br>A Claude Code plugin that takes a non-fiction book from intake interview to fact-checked manuscript
 
 - 🚚 **[agent-workspace-tools](#-agent-workspace-tools)** · 🟠 Pre-release<br>`awt`, an offline CLI that moves a project and its Claude Code history together
 
 - 🧩 **[agent-plugins](#-agent-plugins)** · 🟢 Stable<br>The plugin marketplace to install from
+
+- 📊 **[agent-resource-monitor](#-agent-resource-monitor)** · 🟡 Beta · 🆕 New<br>See which AI coding agent session, helper process, or leftover is filling your Windows PC, and stop just that one
 
 
 ### Knowledge and writing tools
@@ -78,7 +80,9 @@ Version badges on this page update themselves. Everything else is written by han
 
 ### Tabletop games
 
-- 🧭 **[ttrpg-five-foot-step](#-ttrpg-five-foot-step)** · 🟠 Pre-release · 🚀 Start here · 🆕 New<br>A battle map editor for game masters that lets you walk the map at eye level
+- 🧭 **[ttrpg-five-foot-step](#-ttrpg-five-foot-step)** · 🟡 Beta · 🚀 Start here · 🆕 New<br>A battle map editor for game masters that lets you walk the map at eye level
+
+- 🏰 **[ttrpg-living-maps](#-ttrpg-living-maps)** · 🟠 Pre-release · 🆕 New<br>An early project to turn a written brief into a 2D map and an explorable 3D scene from one editable place
 
 
 ---
@@ -100,20 +104,21 @@ For people who work with Claude Code or Codex every day. New here? Start with [p
 
 Pick up tomorrow exactly where today's agent session stopped. These skills cover the work around the work. They close a session cleanly, turn raw thinking into a decision, and carry a feature from spec to a taggable release. The plugin was renamed from prisant-utilities to prisant-powertools; GitHub redirects the old links.
 
-**What's inside:** fifteen skills, all prefixed `plab-`, for Claude Code and Codex.
+**What's inside:** eighteen skills, all prefixed `plab-`, for Claude Code and Codex.
 
 - `plab-wrap-session` and `plab-continue-session`: a matched pair that writes a structured session log, then resumes from it
 - `plab-strategy-brief` and `plab-guide`: turn a brain dump into a decision-ready analysis, or build a guide bundle (Markdown, an ADHD-formatted variant, a quick-reference HTML page, and a short PDF)
 - `plab-ai-review`: runs a structured peer review of a document with a second model
 - `plab-spec` and `plab-release-plan`: numbered, source-cited acceptance criteria, then a release plan that gates the tag (the release plan is manual invocation only)
 - `plab-resolve-open-items`: walks through a session's open questions and decisions, and writes each answer back to its home document
-- `plab-init-project`, `plab-audit`, `plab-current-status`, `plab-usage-audit`, `plab-project-pulse`, `plab-ship`, and `plab-org-profile-readme`: scaffold agent infrastructure into a repo, audit one into a five-file bundle with a ranked roadmap, write a dated status snapshot, audit a week of your Claude Code usage, roll your repos into a weekly pulse, document, verify, and merge finished branches, or keep an organization's profile README current (all manual invocation only)
+- `plab-init-project`, `plab-audit`, `plab-current-status`, `plab-docs-plan`, `plab-docs-write`, and `plab-docs-refresh`: scaffold agent infrastructure into a repo, audit one into a five-file bundle with a ranked roadmap, write a dated status snapshot, and plan, write, and correct a repository's documentation (all manual invocation only)
+- `plab-usage-audit`, `plab-project-pulse`, `plab-ship`, and `plab-org-profile-readme`: audit a week of your Claude Code usage, roll your repos into a weekly pulse, document, verify, and merge finished branches, or keep an organization's profile README current (all manual invocation only)
 
 **Recent releases:**
 
-- [v0.16.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.16.0) (Dec 2026): In the Claude desktop app, a session resumed with `plab-continue-session` now titles itself from the work it takes up. A session log written after a resume also records whether the plan it resumed was followed.
-- [v0.15.1](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.15.1) (Nov 2026): The plugin listings in Claude Code and Codex now end their description with the release date. No skill changed.
-- [v0.15.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.15.0) (Nov 2026): The Codex plugin page now shows a website, a developer, descriptions, and suggested prompts. No skill changed.
+- [v0.19.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.19.0) (Dec 2026): `plab-init-project` is rebuilt to ask its questions first, write finished files, and show every change to an existing file before making it. `plab-docs-refresh` now also catches a code block that never closes.
+- [v0.18.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.18.0) (Dec 2026): Three new skills look after a repository's documentation: `plab-docs-plan` finds what is missing, `plab-docs-write` writes and tries a page, and `plab-docs-refresh` corrects what is no longer true. `plab-ship` also stops missing two kinds of credential.
+- [v0.17.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.17.0) (Dec 2026): `plab-ship` can release through a repository that releases on merge, deciding per branch whether to bump the version and leaving the tag to the release workflow.
 
 **Status:** actively released, with frequent point releases. The marketplace sometimes pins one release behind the latest.
 
@@ -132,7 +137,7 @@ Pick up tomorrow exactly where today's agent session stopped. These skills cover
 
 Write a non-fiction book with Claude without losing track of what is true. Specialist subagents draft, every factual claim is tied to a source or marked unverified, and a quality gate decides when a chapter is done.
 
-**What's inside:** a Claude Code plugin with 15 skills, 8 subagents, and 9 command-line engines.
+**What's inside:** a Claude Code plugin with 19 skills, 11 subagents, and 9 command-line engines.
 
 - An intake interview that captures your book's thesis, audience, and voice, with the voice measured from your own writing
 - Research that builds an evidence ledger, and drafting that anchors every factual claim to it or tags it `[UNVERIFIED]`
@@ -143,9 +148,9 @@ Write a non-fiction book with Claude without losing track of what is true. Speci
 
 **Recent releases:**
 
-- [v0.3.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.3.0) (Dec 2026): Two new guides take a new or an existing book from install to a first checked chapter. The status board shows each chapter's gate history, and the chapter check can now find a name capitalized two ways across chapters.
-- [v0.2.4](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.4) (Nov 2026): The quality gate now warns when a claim cites a source record that was deleted. A corrected source reopens its claims once, instead of at every session.
-- [v0.2.3](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.2.3) (Nov 2026): A gate check on a chapter name that matches no chapter now stops with an error. Before, it reported a pass.
+- [v0.9.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.9.0) (Dec 2026): A pre-publication checklist skill reports the AI-use disclosure, the permissions log, the sensitivity review, and the human final pass, and records a sign-off only after you say yes to it. An evidence entry can now note who set its risk.
+- [v0.8.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.8.0) (Dec 2026): You can mark how risky each claim is and let routine gaps warn instead of block, and keep a log of material that may need a rights holder's permission. Typed sign-offs mean only a final-pass sign-off makes a chapter final.
+- [v0.7.0](https://github.com/prisant-labs/nonfiction-studio/releases/tag/v0.7.0) (Dec 2026): The plugin now measures who wrote each paragraph of your book, can track the promises your book makes to its reader, and can draw its records as pages you open in a browser.
 
 **Status:** the core authoring workflow is complete and is tested end to end in the Claude Code CLI on Ubuntu and Windows. Cowork and claude.ai chat cannot install the plugin as shipped, because it keeps its command-line tools in a top-level `bin/` folder; moving them is an open decision. Needs Node 22.12 or later.
 
@@ -169,7 +174,7 @@ Move a project folder without orphaning its Claude Code history. Claude Code key
 
 **Recent changes (unreleased):**
 
-- [v1.0.0, unreleased](https://github.com/prisant-labs/agent-workspace-tools/blob/main/CHANGELOG.md#100---unreleased): A move carries a project's transcripts, history, and plugin state with it, and rolls back automatically if verification fails. New `archive`, `associate`, and `repair` commands keep old history from being lost.
+- [v1.0.0, unreleased](https://github.com/prisant-labs/agent-workspace-tools/blob/main/CHANGELOG.md#100---unreleased): A move carries a project's transcripts, history, and plugin state, and rolls back automatically if verification fails. New archive, associate, and repair commands preserve old history, fix a corrupted drive letter, and block symlinks or junctions from leaking outside content.
 - [v0.1.0, never tagged](https://github.com/prisant-labs/agent-workspace-tools/blob/main/CHANGELOG.md#010---internal-milestone-not-tagged): `doctor` finds stale path references across your Claude Code install, and `scan` shows everything stored for one project. Both only read, and neither writes.
 
 **Status:** in active development. v1.0 is feature-complete but not yet tagged, so for now you build it from source with Rust. Windows only.
@@ -192,11 +197,48 @@ Add one marketplace, and every Prisant Labs plugin becomes a one-line install, i
 
 **Recent catalog changes:**
 
-- [Dec 4, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-04): `nonfiction-studio` is repinned to v0.3.0, and `prisant-powertools` to v0.16.0, which titles a resumed session in the Claude desktop app from the work it takes up.
-- [Nov 30, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-30): `nonfiction-studio` is repinned to v0.2.4. The quality gate warns when a claim's source record is missing, and a corrected source reopens its claims once.
-- [Nov 25, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-11-25): `prisant-powertools` is repinned to v0.15.1 and v0.15.0, so its listings end with the release date and the Codex plugin page shows a website and suggested prompts.
+- [Dec 24, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-24): `prisant-powertools` is repinned to v0.19.0, following up on the new documentation skills with a safer `plab-init-project` and a `plab-docs-refresh` fix.
+- [Dec 16, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-16): `prisant-powertools` is repinned to v0.18.0, adding three skills that plan, write, and refresh a repository's documentation.
+- [Dec 12, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-12): `prisant-powertools` is repinned to v0.17.0, adding release-on-merge support to `plab-ship`.
 
 **Status:** live. Both listed plugins, prisant-powertools and nonfiction-studio, install now.
+
+---
+
+### 📊 [agent-resource-monitor](https://github.com/prisant-labs/agent-resource-monitor)
+
+*🟡 Beta · 🆕 New · Windows*
+
+![release](https://img.shields.io/github/v/release/prisant-labs/agent-resource-monitor?display_name=tag&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/agent-resource-monitor?style=flat-square)
+
+**[Try the demo](https://projects.prisantlabs.com/agent-resource-monitor/demo/)** in your browser, on an invented PC where nothing real is stopped. To run your own copy:
+
+```powershell
+git clone https://github.com/prisant-labs/agent-resource-monitor
+cd agent-resource-monitor
+python -m pip install psutil pywin32
+python -m agent_resource_monitor collect
+python -m agent_resource_monitor screen
+```
+
+See which AI coding agent session, helper process, or leftover is filling a Windows PC's memory, and stop just that one. Windows cannot tell dozens of identical `node.exe` and `claude.exe` processes apart.
+
+**What's inside:**
+
+- Each Claude session, Codex, browser, and other program as one row, with everything it started, and a row of its own for a leftover whose starting program has exited
+- A Stop button beside nearly every row, with a second yes needed wherever work could be lost, and a never-stop list that protects the monitor, Windows' own programs, and programs of other users
+- A recorder that samples memory, processor, and GPU every five minutes and keeps the peak and up to three causes of a slowdown
+- A Windows notification when 85 percent of memory is committed
+- A tray program that opens the page in your default or chosen browser, with switches for recording and for starting with Windows
+- A row of its own for a browser a script controls, such as "Google Chrome, run by a script," so it does not count as yours
+
+**Recent releases:**
+
+- [v0.5.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.5.0) (Dec 2026): A safety review fixed ten stopping faults, including a leftover console window that could end every program inside it and a browser tab that could close without warning about unsaved work.
+- [v0.4.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.4.0) (Dec 2026): Nearly every row can now be stopped, not only idle sessions and leftovers, and stopping one process inside a row keeps the session running.
+- [v0.3.1](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.3.1) (Dec 2026): Fixes two faults in the recorder: lowering Time between samples no longer logs a false missing-samples event, and hourly averages keep the lowest commit limit and failed-reading peaks.
+
+**Status:** a new, actively released tool. There is no installer yet; the tray program is built on your own PC. Windows only.
 
 ---
 
@@ -304,9 +346,9 @@ Reach your favorite folders and Markdown files in one click. Favorites adds a Ty
 
 **Recent releases:**
 
+- [0.5.2](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.5.2) (Dec 2026): Returning to Typora on macOS no longer starts a second Browse listing for a folder that is still loading, which could raise a second **Run Command** prompt.
+- [0.5.1](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.5.1) (Dec 2026): Keeps names with `#`, `?`, or `%` whole when chosen on a Mac, and gives Browse up to a minute to list a folder there instead of ten seconds.
 - [0.5.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.5.0) (Nov 2026): You can create a new group while you add a Favorite, and move a Favorite to another group by dragging it.
-- [0.4.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.4.0) (Nov 2026): Add Favorite can now save any Markdown file or folder, through Typora's own dialogs or a typed path. These additions have automated tests, but nobody has tried them in Typora yet.
-- [0.3.0](https://github.com/prisant-labs/typora-plugin-favorite-folders-files/releases/tag/0.3.0) (Oct 2026): Add a Browse root with Typora's own folder picker, and move Home and Drives anywhere in your root list. Favorites, Recent, and Browse each get their own icon.
 
 **Status:** an early release. Windows is the development platform, where it has been installed and used, though its full native test checklist is still in progress. macOS is supported but less tested natively: Recent now works on both platforms, but Browse's macOS behavior is unconfirmed in Typora. Needs Community Plugin 2.10.21 or later.
 
@@ -364,9 +406,9 @@ Keep your folders one click away inside File Explorer itself. This project began
 
 **Recent releases:**
 
-- [v4.6.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.1) (Dec 2026): A drive dragged into a tab keeps its name. Reordering tabs by drag keeps the selected tab and lands where the drop marker shows.
-- [v4.6.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.6.0) (Dec 2026): Dropping files from Explorer onto a folder in the pane no longer moves or copies them unless you turn on **Drop onto folders**. Every drag from Explorer now says what the drop will do.
-- [v4.5.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.5.1) (Dec 2026): Escape closes a pane menu inside Explorer and inside a file dialog. Two Settings search results now leave keyboard focus where it is useful.
+- [v4.10.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.10.1) (Dec 2026): Duplicating a profile or copying a group to another profile no longer drops groups and tabs stored in a cloud-synced folder. A restored snapshot's old groups now save before they go to the Recycle Bin.
+- [v4.10.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.10.0) (Dec 2026): Settings gained Snapshots, which save every profile's groups, tabs, pins, and colors so you can restore or delete them later. PowerPane also takes one automatically before a new version's first start and before you import a settings file.
+- [v4.9.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.9.0) (Dec 2026): Fixes two causes of a folder click doing nothing, including when File Explorer loses track of a window or another window hangs. Tabs can now carry an icon and a color, and a double-click expands or collapses a group instead of renaming it.
 
 **Status:** actively released. Recent changes were checked in Windows Sandbox and by unit tests, and a few issues stay open, such as importing Quick Access pins and an occasional busy cursor in Explorer. Each release carries checksums and a build provenance attestation.
 
@@ -457,9 +499,9 @@ Give any git repository a website without running a server or a frontend build. 
 
 **Recent releases:**
 
-- [v1.5.2](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.2) (Dec 2026): Updates the bundled Markdown and Mermaid libraries, and stops a false broken-link report for indented code inside a block quote. No workflow change is needed.
-- [v1.5.1](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.1) (Dec 2026): A link to a hand-written anchor in a Markdown file now lands on that anchor instead of staying at the top of the file.
-- [v1.5.0](https://github.com/prisant-labs/repo-pages/releases/tag/v1.5.0) (Dec 2026): Search now matches the text of Markdown files, and CSV charts gain more aggregations and sorting. The repository map can color files by their last change.
+- [v1.7.2](https://github.com/prisant-labs/repo-pages/releases/tag/v1.7.2) (Dec 2026): Updates the bundled Markdown library and fixes a Firefox keyboard problem in the Settings panel. The action now stops with a clear message if it runs on a Python older than 3.10.
+- [v1.7.1](https://github.com/prisant-labs/repo-pages/releases/tag/v1.7.1) (Dec 2026): Updates the bundled Markdown library, fixing twelve parsing edge cases and four other problems. No site needs any change to pick it up.
+- [v1.7.0](https://github.com/prisant-labs/repo-pages/releases/tag/v1.7.0) (Dec 2026): Settings now docks beside the file panel on wide screens, with three tabs, a changed-setting indicator, and one-click Quick look presets. A rendered document can no longer disturb the sidebar's tabs or take over the footer.
 
 **Status:** active, and the action, viewer, and generator all run the live demo. repo-pages publishes nearly every tracked file. A GitHub Pages site can be public even when its repository is private, so read the [FAQ](https://github.com/prisant-labs/repo-pages#-faq) before you deploy.
 
@@ -529,32 +571,70 @@ Print a part sized to the thing it has to fit, instead of hunting for one that a
 
 Tools for game masters who run tabletop roleplaying games. New here? Start with [Five Foot Step](#-ttrpg-five-foot-step).
 
-### 🧭 [ttrpg-five-foot-step](https://projects.prisantlabs.com/ttrpg-five-foot-step/)
+### 🧭 [ttrpg-five-foot-step](https://github.com/prisant-labs/ttrpg-five-foot-step)
 
-*🟠 Pre-release · 🚀 Start here · 🆕 New · Desktop browser, no install*
+*🟡 Beta · 🚀 Start here · 🆕 New · Desktop browser, no install*
 
-![website](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Fttrpg-five-foot-step%2F&label=site&style=flat-square)
+![release](https://img.shields.io/github/v/release/prisant-labs/ttrpg-five-foot-step?display_name=tag&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/ttrpg-five-foot-step?style=flat-square) ![website](https://img.shields.io/website?url=https%3A%2F%2Fprojects.prisantlabs.com%2Fttrpg-five-foot-step%2F&label=site&style=flat-square)
 
 **Get it:** open [the editor](https://projects.prisantlabs.com/ttrpg-five-foot-step/) in a desktop browser. Nothing to install.
 
-Draw a battle map for your table, then walk through it at eye level to see what your players will see. The editor is one HTML file, makes no network requests, and generates all of its art in code.
+Draw a battle map for your table, then walk through it at eye level to see what your players will see. All art is generated in code, and the editor makes no network requests.
 
 **What's inside:**
 
-- A 2D grid editor with tools for rooms, walls, doors, objects, and prebuilt rooms
+- A 2D grid editor with tools for rooms, walls, doors, objects, prebuilt rooms, and set dressing in twelve themes
 - A first-person walkthrough, where doors and stairs work as you move
-- 33 settings, 25 floors, and 148 object types
-- 48 prebuilt rooms and scenes, a seeded layout generator, and 15 sample maps
-- A 3D view of the current map that you can orbit, cut away, or walk through
-- A preview of the rebuilt app, kept beside the current editor
+- More than 40 settings, 25 floors, and more than 270 objects, including creature tokens
+- More than 70 prebuilt rooms and scenes, a seeded layout generator, and 15 sample maps
+- A Bird's-eye 3D view of the current map that you can orbit, cut away, or walk through
+- Print a map at one inch a square across tiled pages, or show it full screen in TV mode to the same scale
 
-**Recent changes:** the site was first published in December 2026. The source repository is private, so there is no public changelog yet.
+**Recent releases:**
 
-**Status:** an early pre-release that has not been play-tested at a real table. The site is public, but the source is private and has no license yet.
+- [v0.8.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.8.0) (Dec 2026): Print maps at one inch a square across tiled pages for miniatures, or show a level full screen in TV mode at the same scale. The browser now keeps every map you work on, and areas, prebuilts, and undo are much harder to lose.
+- [v0.7.1](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.7.1) (Dec 2026): The editor now warns when it cannot keep a copy of your map, and asks before anything replaces unsaved changes it could not autosave.
+- [v0.7.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.7.0) (Dec 2026): The editor no longer loads as one file from disk; open it on the website or serve a built copy. Bird's-eye now runs on a current version of three.js, keeping the look it had.
+
+**Status:** an early beta that has not been play-tested at a real table. The source is now public, under the AGPL-3.0 license.
 
 ---
 
-Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. The models in 3d-printable-models are CC BY-NC 4.0, and its shared scripts are MIT. Five Foot Step has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
+### 🏰 [ttrpg-living-maps](https://github.com/prisant-labs/ttrpg-living-maps)
+
+*🟠 Pre-release · 🆕 New · Node.js*
+
+![last commit](https://img.shields.io/github/last-commit/prisant-labs/ttrpg-living-maps?style=flat-square)
+
+**Get it:** clone the repository and run the checks.
+
+```bash
+git clone https://github.com/prisant-labs/ttrpg-living-maps.git
+cd ttrpg-living-maps
+npm ci
+npm run check
+```
+
+Turn a written brief or a drawing into an illustrated 2D map and a 3D scene you can explore from one editable place, so moving a piece once moves it in both views.
+
+**What's inside:**
+
+- `engine/`: shared geography, generation, 2D and 3D rendering, and animation
+- `studio/`: visual editing and preview
+- `plugins/`: separate Claude Code and Codex integrations
+- `assets/` and `examples/`: reusable art and small public examples, including an original crossing example
+- `experiments/` and `benchmarks/`: visual studies and repeatable measurements
+- `tests/` and `docs/ARCHITECTURE.md`: automated checks and the project's architecture and boundaries
+
+**Recent changes (unreleased):**
+
+- [Unreleased](https://github.com/prisant-labs/ttrpg-living-maps/blob/main/CHANGELOG.md#unreleased): Added the initial repository layout for a shared map engine, a visual studio, and two plugin adapters, with a small original map example and checks for its geography.
+
+**Status:** an early repository of project layout and tests. The editor, renderers, and plugins are still planned, so there is no plugin to install yet.
+
+---
+
+Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. The models in 3d-printable-models are CC BY-NC 4.0, and its shared scripts are MIT. Five Foot Step is AGPL-3.0. Living Maps has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
 
 <div align="center">
 
