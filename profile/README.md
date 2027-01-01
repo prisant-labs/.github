@@ -43,6 +43,8 @@ Version badges on this page update themselves. Everything else is written by han
 
 - 📊 **[agent-resource-monitor](#-agent-resource-monitor)** · 🟡 Beta · 🆕 New<br>See which AI coding agent session, helper process, or leftover is filling your Windows PC, and stop just that one
 
+- 🎯 **[agent-confidence-and-evidence](#-agent-confidence-and-evidence)** · 🟠 Pre-release · 🆕 New<br>See which claims in an AI's answer you should check before you rely on it, and why
+
 
 ### Knowledge and writing tools
 
@@ -85,6 +87,16 @@ Version badges on this page update themselves. Everything else is written by han
 - 🏰 **[ttrpg-living-maps](#-ttrpg-living-maps)** · 🟠 Pre-release · 🆕 New<br>An early project to turn a written brief into a 2D map and an explorable 3D scene from one editable place
 
 
+### Design and visual reference
+
+- 🖼 **[design-style-library](#-design-style-library)** · 🟠 Pre-release · 🚀 Start here · 🆕 New<br>Browse 213 illustrated design guides and a 6,030-term research index, then compare, mix, and export your own designs
+
+
+### Messaging tools
+
+- 📨 **[message-export-archive-for-slack](#-message-export-archive-for-slack)** · 🟡 Beta · 🚀 Start here · 🆕 New<br>Keep your own offline, readable copy of the Slack conversations you choose
+
+
 ---
 
 ## 🤖 Agent tooling
@@ -116,9 +128,9 @@ Pick up tomorrow exactly where today's agent session stopped. These skills cover
 
 **Recent releases:**
 
+- [v0.20.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.20.0) (Jan 2027): The documentation map that the docs skills read moves to `docs/internal/docs-map.md`, and a mistake in it is now reported instead of silently ignored. A new guide shows how to write, check, and move one.
+- [v0.19.2](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.19.2) (Dec 2026): `plab-wrap-session` now starts only when you ask for it, and its instructions are shortened so they survive a long session. `plab-continue-session` resumes correctly after a branch is merged and deleted, and `plab-usage-audit` prices the current models.
 - [v0.19.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.19.0) (Dec 2026): `plab-init-project` is rebuilt to ask its questions first, write finished files, and show every change to an existing file before making it. `plab-docs-refresh` now also catches a code block that never closes.
-- [v0.18.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.18.0) (Dec 2026): Three new skills look after a repository's documentation: `plab-docs-plan` finds what is missing, `plab-docs-write` writes and tries a page, and `plab-docs-refresh` corrects what is no longer true. `plab-ship` also stops missing two kinds of credential.
-- [v0.17.0](https://github.com/prisant-labs/prisant-powertools/releases/tag/v0.17.0) (Dec 2026): `plab-ship` can release through a repository that releases on merge, deciding per branch whether to bump the version and leaving the tag to the release workflow.
 
 **Status:** actively released, with frequent point releases. The marketplace sometimes pins one release behind the latest.
 
@@ -197,9 +209,9 @@ Add one marketplace, and every Prisant Labs plugin becomes a one-line install, i
 
 **Recent catalog changes:**
 
-- [Dec 24, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-24): `prisant-powertools` is repinned to v0.19.0, following up on the new documentation skills with a safer `plab-init-project` and a `plab-docs-refresh` fix.
-- [Dec 16, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-16): `prisant-powertools` is repinned to v0.18.0, adding three skills that plan, write, and refresh a repository's documentation.
-- [Dec 12, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-12): `prisant-powertools` is repinned to v0.17.0, adding release-on-merge support to `plab-ship`.
+- [Jan 1, 2027](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2027-01-01): `prisant-powertools` is repinned to v0.20.0. The documentation map its docs skills read moves to `docs/internal/docs-map.md`, and a mistake in it is now reported instead of ignored.
+- [Dec 27, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-27): `prisant-powertools` is repinned to v0.19.2. `plab-wrap-session` starts only when asked, `plab-continue-session` resumes after a branch is merged and deleted, and `plab-usage-audit` prices the current models.
+- [Dec 25, 2026](https://github.com/prisant-labs/agent-plugins/blob/main/CHANGELOG.md#2026-12-25): `nonfiction-studio` is repinned to v0.9.1 and `prisant-powertools` to v0.19.1. Both drop their quality-tier badge as `agent-skills-toolkit` retires tiers, with no change to either plugin's skills or agents.
 
 **Status:** live. Both listed plugins, prisant-powertools and nonfiction-studio, install now.
 
@@ -234,11 +246,41 @@ See which AI coding agent session, helper process, or leftover is filling a Wind
 
 **Recent releases:**
 
+- [v0.7.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.7.0) (Jan 2027): A new start page sorts everything by what a stop could cost, with ChatGPT and Codex totals in one place. Upgrading rewrites the history file, so back up `~/.agent-resource-monitor` first if you may want to roll back.
+- [v0.6.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.6.0) (Dec 2026): The History tab now ranks which programs caused the worst slowdowns of the last day, week, or 90 days. A program an agent starts through Git Bash is now grouped under its session instead of appearing as a stray leftover.
 - [v0.5.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.5.0) (Dec 2026): A safety review fixed ten stopping faults, including a leftover console window that could end every program inside it and a browser tab that could close without warning about unsaved work.
-- [v0.4.0](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.4.0) (Dec 2026): Nearly every row can now be stopped, not only idle sessions and leftovers, and stopping one process inside a row keeps the session running.
-- [v0.3.1](https://github.com/prisant-labs/agent-resource-monitor/releases/tag/v0.3.1) (Dec 2026): Fixes two faults in the recorder: lowering Time between samples no longer logs a false missing-samples event, and hourly averages keep the lowest commit limit and failed-reading peaks.
 
 **Status:** a new, actively released tool. There is no installer yet; the tray program is built on your own PC. Windows only.
+
+---
+
+### 🎯 [agent-confidence-and-evidence](https://github.com/prisant-labs/agent-confidence-and-evidence)
+
+*🟠 Pre-release · 🆕 New · Claude Code and Codex*
+
+![last commit](https://img.shields.io/github/last-commit/prisant-labs/agent-confidence-and-evidence?style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/agent-confidence-and-evidence?style=flat-square)
+
+```bash
+git clone https://github.com/prisant-labs/agent-confidence-and-evidence.git
+claude --plugin-dir "PATH"
+```
+
+See which claims in an AI's answer deserve a second look before you rely on them, and why. This plugin tells the agent to go back to the evidence, claim by claim, and report what it found and what is missing.
+
+**What's inside:** three agent skills for Claude Code, tried once each in Codex.
+
+- `check` rates the important claims in a file, a pasted text, or the agent's last answer, worst claim first
+- `investigate` looks for evidence for and against one claim, or plans how to settle it with `--plan`
+- `annotate` writes a copy of a Markdown document with a mark beside each rated claim and the evidence at the end
+- Every status comes from the same fixed rules, covering Confirmed, Disproved, High, Medium, Low, Judgment, Source unavailable, and Check failed
+- The web is on by default for checking claims; `--no-web` keeps the agent to your files and the conversation
+- `--fresh` hands the rating to a new agent that has not seen the conversation, instead of letting the agent that wrote the text rate it too
+
+**Recent changes (unreleased):**
+
+- [Unreleased](https://github.com/prisant-labs/agent-confidence-and-evidence/blob/main/CHANGELOG.md#unreleased): The first version adds three skills, `check`, `investigate`, and `annotate`, that rate an agent's claims against the evidence. It also adds guides for a first check, daily use, and how the ratings are tested.
+
+**Status:** an early, untested version. The three skills run, but nobody yet knows how often a rating is right, and a first small test is under way.
 
 ---
 
@@ -406,9 +448,9 @@ Keep your folders one click away inside File Explorer itself. This project began
 
 **Recent releases:**
 
+- [v4.11.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.11.0) (Dec 2026): A Hide tab option removes a tab without deleting it, and Duplicate tab or group copies it with its settings. Reordering groups no longer expands collapsed groups below them or resets a multi-tab group to its first tab.
+- [v4.10.2](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.10.2) (Dec 2026): PowerPane now reads a settings file that starts with a byte-order mark instead of resetting to defaults. An unreadable settings file is now kept as a backup, and one hung Explorer window no longer freezes every pane.
 - [v4.10.1](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.10.1) (Dec 2026): Duplicating a profile or copying a group to another profile no longer drops groups and tabs stored in a cloud-synced folder. A restored snapshot's old groups now save before they go to the Recycle Bin.
-- [v4.10.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.10.0) (Dec 2026): Settings gained Snapshots, which save every profile's groups, tabs, pins, and colors so you can restore or delete them later. PowerPane also takes one automatically before a new version's first start and before you import a settings file.
-- [v4.9.0](https://github.com/prisant-labs/windows-explorer-powerpane/releases/tag/v4.9.0) (Dec 2026): Fixes two causes of a folder click doing nothing, including when File Explorer loses track of a window or another window hangs. Tabs can now carry an icon and a color, and a double-click expands or collapses a group instead of renaming it.
 
 **Status:** actively released. Recent changes were checked in Windows Sandbox and by unit tests, and a few issues stay open, such as importing Quick Access pins and an occasional busy cursor in Explorer. Each release carries checksums and a build provenance attestation.
 
@@ -592,9 +634,9 @@ Draw a battle map for your table, then walk through it at eye level to see what 
 
 **Recent releases:**
 
-- [v0.8.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.8.0) (Dec 2026): Print maps at one inch a square across tiled pages for miniatures, or show a level full screen in TV mode at the same scale. The browser now keeps every map you work on, and areas, prebuilts, and undo are much harder to lose.
-- [v0.7.1](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.7.1) (Dec 2026): The editor now warns when it cannot keep a copy of your map, and asks before anything replaces unsaved changes it could not autosave.
-- [v0.7.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.7.0) (Dec 2026): The editor no longer loads as one file from disk; open it on the website or serve a built copy. Bird's-eye now runs on a current version of three.js, keeping the look it had.
+- [v0.11.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.11.0) (Dec 2026): Bird's-eye gets a visual overhaul: surfaces now show edges and grain, and lights get a soft glow. Furniture no longer blocks the only way into a room on a new Dungeon map.
+- [v0.10.1](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.10.1) (Dec 2026): Walk and Bird's-eye work better on a phone, and cobbles, stone slabs, and wood planks show their pattern again in Bird's-eye. The website gained a history page that tells how Five Foot Step was built, release by release.
+- [v0.10.0](https://github.com/prisant-labs/ttrpg-five-foot-step/releases/tag/v0.10.0) (Dec 2026): Any map can now be shared as a link, either a player copy that hides secrets or a full copy for another game master. Twelve dungeon shapes and four new object packs, sewer, desert ruins, deep cave, and winter, were added.
 
 **Status:** an early beta that has not been play-tested at a real table. The source is now public, under the AGPL-3.0 license.
 
@@ -602,18 +644,11 @@ Draw a battle map for your table, then walk through it at eye level to see what 
 
 ### 🏰 [ttrpg-living-maps](https://github.com/prisant-labs/ttrpg-living-maps)
 
-*🟠 Pre-release · 🆕 New · Node.js*
+*🟠 Pre-release · 🆕 New · Desktop browser, or Node.js to build it*
 
 ![last commit](https://img.shields.io/github/last-commit/prisant-labs/ttrpg-living-maps?style=flat-square)
 
-**Get it:** clone the repository and run the checks.
-
-```bash
-git clone https://github.com/prisant-labs/ttrpg-living-maps.git
-cd ttrpg-living-maps
-npm ci
-npm run check
-```
+**Get it:** try [Three Crossings](https://projects.prisantlabs.com/ttrpg-living-maps/labs/waves/crossings/) in a desktop browser, or clone the repository and run `npm ci && npm run check` to build it yourself.
 
 Turn a written brief or a drawing into an illustrated 2D map and a 3D scene you can explore from one editable place, so moving a piece once moves it in both views.
 
@@ -621,20 +656,83 @@ Turn a written brief or a drawing into an illustrated 2D map and a 3D scene you 
 
 - `engine/`: shared geography, generation, 2D and 3D rendering, and animation
 - `studio/`: visual editing and preview
-- `plugins/`: separate Claude Code and Codex integrations
+- `plugins/`: separate Claude Code and Codex integrations, still planned
 - `assets/` and `examples/`: reusable art and small public examples, including an original crossing example
 - `experiments/` and `benchmarks/`: visual studies and repeatable measurements
 - `tests/` and `docs/ARCHITECTURE.md`: automated checks and the project's architecture and boundaries
 
 **Recent changes (unreleased):**
 
-- [Unreleased](https://github.com/prisant-labs/ttrpg-living-maps/blob/main/CHANGELOG.md#unreleased): Added the initial repository layout for a shared map engine, a visual studio, and two plugin adapters, with a small original map example and checks for its geography.
+- [Unreleased](https://github.com/prisant-labs/ttrpg-living-maps/blob/main/CHANGELOG.md#unreleased): Three Crossings, the first playable editor built on the shared engine, generates three settlement types from a seed and lets you edit two landmarks per town in a synced 2D map and 3D walk. The Quench Cut and Riverlands studies add weathered materials, working lifts, and an editable roof and courtyard.
 
-**Status:** an early repository of project layout and tests. The editor, renderers, and plugins are still planned, so there is no plugin to install yet.
+**Status:** an early project with a first playable editor, Three Crossings, built on the shared engine. Input from sketches or written briefs, and installable Claude Code and Codex plugins, are still future work.
 
 ---
 
-Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. The models in 3d-printable-models are CC BY-NC 4.0, and its shared scripts are MIT. Five Foot Step is AGPL-3.0. Living Maps has no license yet, so all rights are reserved. Issues and pull requests are welcome in each project's own repository.
+## 🗃 Design and visual reference
+
+A browser-based library of illustrated design guides and museum-backed visual references. New here? Start with [design-style-library](#-design-style-library).
+
+### 🖼 [design-style-library](https://github.com/prisant-labs/design-style-library)
+
+*🟠 Pre-release · 🚀 Start here · 🆕 New · Browser, no install*
+
+![last commit](https://img.shields.io/github/last-commit/prisant-labs/design-style-library?style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/design-style-library?style=flat-square)
+
+**Get it:** open [the library](https://projects.prisantlabs.com/design-style-library/) in your browser, or download the offline ZIP from its GitHub page. Nothing to install.
+
+Find a design direction for your own content, starting from a feeling, a picture, or a museum object. That beats guessing at a style from scratch.
+
+**What's inside:**
+
+- 213 illustrated style guides, including 60 close studies of museum objects and 69 original vector illustrations
+- Explore, Directory, Moodboard, and Catalog views that filter, search, and compare the same 601 open-access works
+- Interfaces, which compares up to seventeen real design systems, such as Linear, Notion, Stripe, Vercel Geist, Slack, and Figma, side by side or offline
+- Mixer, which assigns typography, material, structure, and a palette, then exports CSS, a Markdown brief, JSON, or a working HTML prototype
+- Four short hands-on projects covering a poster, a room, a bottle, and a painting
+- A 6,030-term research index that links guides to specific museum works
+
+**Recent changes (unreleased):**
+
+- [Unreleased](https://github.com/prisant-labs/design-style-library/blob/main/CHANGELOG.md#unreleased): Interfaces now compares up to seventeen real design systems side by side, such as Linear, Notion, Stripe, and Figma. Recent polish keeps keyboard focus on the visible filters and keeps the navigation underline aligned with its label.
+
+**Status:** an early, actively updated library with no tagged release yet, so use the hosted version or download the offline ZIP.
+
+---
+
+## 💬 Messaging tools
+
+Tools for keeping your own, readable copy of conversations you are part of. New here? Start with [message-export-archive-for-slack](#-message-export-archive-for-slack).
+
+### 📨 [message-export-archive-for-slack](https://github.com/prisant-labs/message-export-archive-for-slack)
+
+*🟡 Beta · 🚀 Start here · 🆕 New · Chrome or another Chromium browser, and Python 3*
+
+![release](https://img.shields.io/github/v/release/prisant-labs/message-export-archive-for-slack?display_name=tag&include_prereleases&style=flat-square) ![license](https://img.shields.io/github/license/prisant-labs/message-export-archive-for-slack?style=flat-square)
+
+**Get it:** download the extension from its GitHub page, load it unpacked in Chrome, and install Python 3 to merge and read your exports.
+
+Keep your own offline, readable copy of the Slack conversations you choose, without Slack's own export tools or a token to create.
+
+**What's inside:**
+
+- A capture panel for `app.slack.com` that saves a channel, DM, group DM, or thread, with thread replies and an attachments zip
+- `merge.py`, which folds every capture into one archive, with a local merge page and, on macOS, automatic merging
+- `archive/viewer.html`, an offline, chat-style reader with threads, emoji, file cards, and activity charts
+- Share options from the viewer: a copy to paste, Markdown, PDF, a web page, CSV, or JSON
+- Two files written for AI assistants on every merge: the whole archive and the last 30 days, in Markdown
+- A mock Slack server and a fictional test workspace, so you can try the tool before pointing it at a real one
+
+**Recent releases:**
+
+- [v1.8.0](https://github.com/prisant-labs/message-export-archive-for-slack/releases/tag/v1.8.0) (Dec 2026, pre-release): Sharing from the viewer now works, app messages and link previews are shown, and a damaged archive can repair itself.
+- [v1.7.0](https://github.com/prisant-labs/message-export-archive-for-slack/releases/tag/v1.7.0) (Dec 2026, pre-release): The panel now asks permission before its first use, and needs no standing access to Slack between sessions. It also keeps itself out of reach of the page's own code.
+
+**Status:** a pre-release tested only against a fake Slack; earlier versions were tried on one real workspace, for part of what the tool does. Not affiliated with or endorsed by Slack.
+
+---
+
+Each project carries its own license: MIT for most, Apache-2.0 for obsidian-tag-visibility, and CC0 for the vault content in obsidian-vault-collection, whose code is MIT. The models in 3d-printable-models are CC BY-NC 4.0, and its shared scripts are MIT. Five Foot Step is AGPL-3.0. Living Maps has no license yet, so all rights are reserved. Design Style Library's own code is MIT. Its museum and Getty source material is CC0, and its bundled fonts keep their own SIL Open Font Licenses. Issues and pull requests are welcome in each project's own repository.
 
 <div align="center">
 
